@@ -130,7 +130,11 @@ Educational Analytics | Skill Development | CSR Training Impact Analysis
 
 <img width="1539" height="813" alt="image" src="https://github.com/user-attachments/assets/ad25f726-6d6f-4c61-b7e2-0b502e0ee892" />
 
+
+
 <img width="1170" height="658" alt="Pre  post Analysis Dashboard" src="https://github.com/user-attachments/assets/8c779c76-3836-4e0e-beaf-d988778275c9" />
+
+
 
 <img width="1171" height="658" alt="Skill Wise Analysis Dashboard Snip" src="https://github.com/user-attachments/assets/0ef4722f-fbeb-41fe-bae3-1ef94c3fdd56" />
 
